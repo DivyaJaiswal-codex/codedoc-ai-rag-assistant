@@ -1,0 +1,26 @@
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python
+backend/__pycache__/
+backend/**/__pycache__/
+backend/.venv/
+backend/venv/
+*.pyc
+
+# Env
+backend/.env
+
+# Runtime data (keep folders, ignore contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/vector_store/*
+!backend/vector_store/.gitkeep
+backend/generated_docs/*
+!backend/generated_docs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
